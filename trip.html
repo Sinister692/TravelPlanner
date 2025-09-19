@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Custom Trip - Horizon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header trip-header">
+        <div class="container">
+            <a href="index.html" class="logo">Horizon</a>
+            <h1 id="trip-title">Your Unforgettable Journey to...</h1>
+        </div>
+    </header>
+
+    <main class="trip-page-main">
+        <div class="itinerary-container">
+            <!-- Itinerary will be structured here -->
+            <div class="day-schedule">
+                <h2>Day 1: Arrival & Exploration</h2>
+                <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-plane-arrival"></i></div>
+                    <div class="item-details">
+                        <h3>Arrival & Hotel Check-in</h3>
+                        <p>Arrive at the main airport, pick up your rental car, and check into your pre-booked hotel in the city center.</p>
+                    </div>
+                </div>
+                <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-utensils"></i></div>
+                    <div class="item-details">
+                        <h3>Lunch at a Local Gem</h3>
+                        <p>Enjoy an authentic taste of the local cuisine at "Le Petit Bistro," a highly-rated spot known for its traditional flavors.</p>
+                    </div>
+                </div>
+                <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-landmark"></i></div>
+                    <div class="item-details">
+                        <h3>Afternoon at the Old Town</h3>
+                        <p>Wander through the historic Old Town, visit the Grand Cathedral, and explore the charming cobblestone streets.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-schedule">
+                <h2>Day 2: Culture & Adventure</h2>
+                <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-palette"></i></div>
+                    <div class="item-details">
+                        <h3>Morning at the Art Museum</h3>
+                        <p>Explore five centuries of art at the National Art Museum, home to both classic and contemporary masterpieces.</p>
+                    </div>
+                </div>
+                 <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-mountain-sun"></i></div>
+                    <div class="item-details">
+                        <h3>Hike to Sunset Point</h3>
+                        <p>Take a scenic 2-hour hike to Sunset Point for breathtaking panoramic views of the entire region.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-schedule">
+                <h2>Day 3: Relaxation & Departure</h2>
+                <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-martini-glass"></i></div>
+                    <div class="item-details">
+                        <h3>Brunch by the Waterfront</h3>
+                        <p>Enjoy a relaxing final brunch at a cafe overlooking the water before heading to the airport.</p>
+                    </div>
+                </div>
+                <div class="day-item">
+                    <div class="item-icon"><i class="fa-solid fa-plane-departure"></i></div>
+                    <div class="item-details">
+                        <h3>Departure</h3>
+                        <p>Return your rental car and catch your flight home, filled with unforgettable memories.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <aside class="trip-sidebar">
+            <div class="sidebar-widget">
+                <h3>Suggested Stays</h3>
+                <div class="suggestion-card">
+                    <h4>The Grand Hotel</h4>
+                    <p>Luxury stay in the heart of the city.</p>
+                </div>
+                <div class="suggestion-card">
+                    <h4>Bayside B&B</h4>
+                    <p>Charming and affordable with great views.</p>
+                </div>
+            </div>
+            <div class="sidebar-widget">
+                <h3>Map Overview</h3>
+                <div id="map-placeholder">
+                    <!-- A real map would be embedded here -->
+                </div>
+            </div>
+            <div class="sidebar-widget">
+                <button class="craft-trip large-cta">Book This Trip</button>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Reusing the footer from the main page -->
+    <footer>
+        <div class="footer-columns">
+            <div class="column">
+                <h3>Product</h3>
+                <ul>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Inspiration</h3>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Destinations</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="social-media">
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+        <div class="legal">
+            <p>&copy; 2025 Horizon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/trip.js"></script>
+</body>
+</html>

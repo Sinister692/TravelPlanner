@@ -387,6 +387,130 @@ section {
     transform: translateY(0);
 }
 
+/* TRIP PAGE STYLES */
+
+/* Header */
+.trip-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+}
+.trip-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo {
+    font-family: var(--headline-font);
+    font-weight: bold;
+    font-size: 1.8rem;
+    color: white;
+    text-decoration: none;
+}
+.trip-header h1 {
+    color: white;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+/* Main Layout */
+.trip-page-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+/* Itinerary Styles */
+.itinerary-container .day-schedule {
+    margin-bottom: 3rem;
+}
+.itinerary-container h2 {
+    text-align: left;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+}
+.day-item {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+.day-item .item-icon {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    width: 40px;
+    text-align: center;
+    padding-top: 0.25rem;
+}
+.day-item .item-details h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem;
+}
+.day-item .item-details p {
+    margin-bottom: 0;
+    color: #666;
+}
+
+/* Sidebar Styles */
+.trip-sidebar .sidebar-widget {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.sidebar-widget h3 {
+    font-size: 1.3rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+}
+.suggestion-card {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+#map-placeholder {
+    width: 100%;
+    height: 200px;
+    background: #e9e9e9 url('https://i.imgur.com/gNo2k1d.png') center center/cover;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #999;
+    margin-top: 1rem;
+}
+.large-cta {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Responsive adjustments for Trip Page */
+@media (max-width: 992px) {
+    .trip-page-main {
+        grid-template-columns: 1fr;
+    }
+    .trip-sidebar {
+        grid-row: 1; /* Move sidebar to the top on mobile */
+    }
+}
+@media (max-width: 768px) {
+    .trip-header .container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
 /* SECTION 5: Real Testimonials */
 .testimonials {
     background-color: var(--secondary-color);

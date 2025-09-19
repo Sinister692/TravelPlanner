@@ -55,4 +55,22 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.observe(element);
     });
 
+    // --- FORM SUBMISSION LOGIC ---
+    const tripForm = document.getElementById('trip-form');
+    if (tripForm) {
+        tripForm.addEventListener('submit', (event) => {
+            event.preventDefault(); // Prevent the default form submission
+            const destinationInput = document.getElementById('destination-input');
+            const destination = destinationInput.value.trim();
+
+            if (destination) {
+                // Redirect to the trip page with the destination as a URL parameter
+                window.location.href = `trip.html?destination=${encodeURIComponent(destination)}`;
+            } else {
+                // Optional: Handle empty input, e.g., show an alert or a message
+                alert('Please enter a destination.');
+            }
+        });
+    }
+
 });
