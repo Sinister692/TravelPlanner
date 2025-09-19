@@ -73,4 +73,15 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // --- SCROLL-TO-TOP BUTTON LOGIC ---
+    const finalCtaButton = document.getElementById('final-cta-button');
+    const heroSection = document.getElementById('hero');
+
+    if (finalCtaButton && heroSection) {
+        finalCtaButton.addEventListener('click', (event) => {
+            event.preventDefault();
+            heroSection.scrollIntoView({ behavior: 'smooth' });
+        });
+    }
+
 });
